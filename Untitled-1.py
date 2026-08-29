@@ -19,5 +19,6 @@ elif op == "Divide" :
 
 else:
     result =("you have entered wrong keyword")
-print (result)
+print ("result",result)
+print("Thanks for using calculator")
 
